@@ -12,7 +12,7 @@ const projects = [
     no: '01', category: 'FULL-STACK / REAL-TIME', title: 'WhatsApp Clone',
     description: 'A real-time messaging experience built with Node.js, Express and Socket.io.',
     stack: 'Node.js  ·  Express  ·  Socket.io',
-    href: 'https://whatsapp-clone-delta.vercel.app/', label: 'View live project',
+    href: 'https://whatsapp-clone-51kmwvfkb-avinash-shukla1s-projects.vercel.app/', label: 'View live project',
     visual: 'chat',
   },
   {
