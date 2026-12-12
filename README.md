@@ -64,7 +64,7 @@
 - **Music Player** — a smaller JavaScript project.
 
 ### Backend & Full-Stack
-- **WhatsApp Clone:** [Live demo](https://whatsapp-clone-delta.vercel.app/) · [Source](https://github.com/avinash-shukla1/whatsapp-clone) — a messaging app built with React, Node.js, Express, MongoDB, and Socket.IO.
+- **WhatsApp Clone:** [Live demo](https://whatsapp-clone-delta.vercel.app/) · [Vercel deployment (login required)](https://whatsapp-clone-51kmwvfkb-avinash-shukla1s-projects.vercel.app/) · [Source](https://github.com/avinash-shukla1/whatsapp-clone) — a messaging app built with React, Node.js, Express, MongoDB, and Socket.IO.
 - **Bookstore App** — a project for readers to explore books and authors.
 
 ### Data Science & AI/ML
