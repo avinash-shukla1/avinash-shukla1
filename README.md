@@ -47,8 +47,9 @@
 - Built with **React.js, Node.js, Express.js, and MongoDB**; deployed to a cloud server and worked on performance improvements.
 
 ## 🏆 Achievements & Certifications
-### **Portfolio Site**
-- [Live Portfolio](https://avinash-shukla1.github.io/Avinash-portfolio/)
+### Portfolio Sites
+- [GitHub Pages portfolio](https://avinash-shukla1.github.io/Avinash-portfolio/)
+- [Azure portfolio](https://frontend-azure-xi-9fum8hsp7s.vercel.app/)
 
 - **Top 20 selected design** — Sheryians Coding School's Senior vs Junior competition.
 - **Certificate in Full-Stack Web Development** — frontend, backend, and React.
@@ -59,11 +60,11 @@
 
 ### Frontend
 - **Q Clay Clone** — animated website built with HTML, CSS, JavaScript, GSAP, Locomotive Scroll, and ScrollTrigger.
-- [Obys Agency Clone](https://avinash-shukla1.github.io/obys.agency-clone/) — an agency website recreation.
+- **Obys Agency Clone:** [Live demo](https://avinash-shukla1.github.io/obys.agency-clone/) · [Source](https://github.com/avinash-shukla1/obys.agency-clone) — a motion-focused frontend recreation.
 - **Music Player** — a smaller JavaScript project.
 
 ### Backend & Full-Stack
-- [WhatsApp Clone](https://whatsapp-clone-delta.vercel.app/) — real-time messaging with Node.js, Express, and Socket.io.
+- **WhatsApp Clone:** [Live demo](https://whatsapp-clone-delta.vercel.app/) · [Source](https://github.com/avinash-shukla1/whatsapp-clone) — a messaging app built with React, Node.js, Express, MongoDB, and Socket.IO.
 - **Bookstore App** — a project for readers to explore books and authors.
 
 ### Data Science & AI/ML
