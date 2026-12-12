@@ -5,7 +5,7 @@
   <a href="https://github.com/avinash-shukla1">GitHub</a> ·
   <a href="https://www.linkedin.com/in/avinash-shukla-66b11823a/">LinkedIn</a> ·
   <a href="https://www.instagram.com/shadow_code_x/">Instagram</a> ·
-  <a href="https://avinash-portfolio-olive.vercel.app/">Portfolio</a>
+  <a href="https://avinash-shukla1.github.io/Avinash-portfolio/">Portfolio</a>
 </p>
 
 ## 🚀 About Me
@@ -48,7 +48,7 @@
 
 ## 🏆 Achievements & Certifications
 ### **Portfolio Site**
-- [Live Portfolio](https://frontend-azure-xi-9fum8hsp7s.vercel.app/)
+- [Live Portfolio](https://avinash-shukla1.github.io/Avinash-portfolio/)
 
 - **Top 20 selected design** — Sheryians Coding School's Senior vs Junior competition.
 - **Certificate in Full-Stack Web Development** — frontend, backend, and React.
