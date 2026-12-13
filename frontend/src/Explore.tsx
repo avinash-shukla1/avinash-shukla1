@@ -18,7 +18,29 @@ const projects: Project[] = [
   { slug: 'ecommerce-cart', title: 'E-commerce Cart', kind: 'Frontend', summary: 'A functional shopping-cart interface from a collection of React projects.', stack: 'React (résumé category)', role: 'Frontend development', context: 'A shopping-cart project listed among React projects in the supplied résumé.', contributions: ['Built an e-commerce cart described as fully functional in the résumé.'], source: 'React projects section of the supplied résumé.', note: 'The résumé mentions a live demo but does not provide a usable URL or a feature breakdown.' },
 ]
 
-const notes = [
+type Note = {
+  slug: string; title: string; label: string; intro: string; paragraphs: string[]
+  sections?: { heading: string; text: string; steps?: string[] }[]
+  sourceUrl?: string
+  date?: string
+}
+
+const notes: Note[] = [
+  {
+    slug: 'react-cart-after-refresh',
+    title: 'How I Made a React Shopping Cart Survive a Page Refresh',
+    label: 'REACT / REDUX TOOLKIT',
+    intro: 'A practical lesson from Pocket: save product IDs and quantities, then calculate the subtotal from the current catalogue.',
+    date: '2026-12-13',
+    paragraphs: ['Refreshing a shopping cart should not empty it. In Pocket, a React and Redux Toolkit demo store, the fix was to save less data, not more.'],
+    sections: [
+      { heading: 'Save IDs and quantities, not prices', text: 'Add the same phone twice and the cart updates one line to quantity two. The catalogue still supplies the name and price, while a Redux selector calculates the item count and subtotal. The browser only saves IDs and quantities, so the stored cart never becomes a second source of prices.' },
+      { heading: 'Validate stored data before restoring it', text: 'Browser storage can outlast a release. A product may disappear from the catalogue, or a quantity may be invalid. Pocket ignores unknown products and invalid quantities during restoration so an old cart does not break the page.' },
+      { heading: 'Test refresh separately from checkout', text: 'These checks cover the behavior you want to preserve:', steps: ['Add the same phone twice. Refresh and confirm there is one line with quantity two and the expected subtotal.', 'Remove it. Refresh again and confirm it stays gone.', 'Restore a saved cart with an unknown product ID and confirm it is ignored.'] },
+      { heading: 'What changes for a real shop?', text: 'Pocket has a demo checkout. It does not charge anyone or submit an order. In a real checkout, the server should recalculate prices and validate stock before accepting the order.' },
+    ],
+    sourceUrl: 'https://github.com/avinash-shukla1/ecom-cart',
+  },
   { slug: 'building-with-both-sides-in-mind', title: 'Building with both sides in mind', label: 'DEVELOPMENT NOTE', intro: 'A good interface depends on the system behind it — and a reliable system still needs to feel clear to the person using it.', paragraphs: ['Working across frontend and backend has changed how I approach a feature. A form is not just fields on a screen; it also needs validation, a useful response when something goes wrong, and a data model that can support the next step.', 'In property-management work, multi-step room creation and image uploads made that connection especially tangible. The interface had to make a complex task understandable, while the API and access rules had to keep the underlying workflow consistent.', 'I try to consider both sides early: what the user is trying to do, and what must be true in the system for that action to work reliably.'] },
   { slug: 'motion-with-a-purpose', title: 'Motion with a purpose', label: 'FRONTEND NOTE', intro: 'An animation earns its place when it makes an experience easier to understand or more memorable.', paragraphs: ['Recreating expressive websites is a useful way to learn the craft behind motion. Timing, typography and scroll behavior shape the feeling of a page as much as its colors or layout do.', 'Projects such as the Obys Agency Clone and Q Clay Clone are experiments in how these pieces fit together. They are not substitutes for clarity: movement works best when the content remains readable and the page remains usable.', 'The detail I come back to is pacing. Give a visitor enough visual energy to be interested, and enough restraint to know where to go next.'] },
 ]
@@ -135,7 +157,7 @@ function CaseStudy({ slug }: { slug: string }) {
 function Writing({ slug }: { slug?: string }) {
   const note = notes.find(item => item.slug === slug)
   if (slug && !note) return <NotFound />
-  if (note) return <article data-lg-key="18de3e4390" className="explore-content note-detail"><a data-lg-key="8b7de558cc" className="back-link" href="/writing">← All notes</a><div data-lg-key="2b1515efb9" className="explore-head"><span data-lg-key="16e259fff8" className="eyebrow">{note.label} / FIELD NOTES</span><h1 data-lg-key="39ced4b391">{note.title}<span data-lg-key="309b7e35cf" className="title-dot">.</span></h1><p data-lg-key="e0edb0a623">{note.intro}</p></div><div data-lg-key="df1ecf700f" className="note-body">{note.paragraphs.map(paragraph => <p data-lg-key="b81e90507c" key={paragraph}>{paragraph}</p>)}</div><a data-lg-key="4bd748130c" className="explore-pill" href="/writing">More writing ↗</a></article>
+  if (note) return <article data-lg-key="18de3e4390" className="explore-content note-detail"><a data-lg-key="8b7de558cc" className="back-link" href="/writing">← All notes</a><div data-lg-key="2b1515efb9" className="explore-head"><span data-lg-key="16e259fff8" className="eyebrow">{note.label} / FIELD NOTES</span><h1 data-lg-key="39ced4b391">{note.title}<span data-lg-key="309b7e35cf" className="title-dot">.</span></h1><p data-lg-key="e0edb0a623">{note.intro}</p>{note.date && <p>Avinash Shukla · <time dateTime={note.date}>13 December 2026</time></p>}</div><div data-lg-key="df1ecf700f" className="note-body">{note.paragraphs.map(paragraph => <p data-lg-key="b81e90507c" key={paragraph}>{paragraph}</p>)}{note.sections?.map(section => <section key={section.heading}><h2>{section.heading}</h2><p>{section.text}</p>{section.steps && <ol>{section.steps.map(step => <li key={step}>{step}</li>)}</ol>}</section>)}{note.sourceUrl && <><p><a className="text-link" href={note.sourceUrl}>See the source and tests ↗</a></p><p><small>Drafted with AI assistance from the project’s public documentation.</small></p></>}</div><a data-lg-key="4bd748130c" className="explore-pill" href="/writing">More writing ↗</a></article>
   return <div data-lg-key="2b17048d74" className="explore-content"><div data-lg-key="09757b91d4" className="explore-head"><span data-lg-key="422c548dea" className="eyebrow">THOUGHTS FROM THE WORK / WRITING</span><h1 data-lg-key="649efb26fe">Field <em data-lg-key="3df0fb3d43">notes.</em></h1><p data-lg-key="fe1b21210f">Short reflections on the craft of building interfaces and the systems behind them.</p></div><div data-lg-key="82f827befc" className="note-list">{notes.map((item, index) => <article data-lg-key="8ec6e23587" className="note-row" key={item.slug}><span data-lg-key="a5a40c4530" className="eyebrow">{String(index + 1).padStart(2, '0')} / {item.label}</span><div data-lg-key="b53b54b76e"><h2 data-lg-key="4653cb8084">{item.title}</h2><p data-lg-key="d17ff6447e">{item.intro}</p></div><a data-lg-key="b744cb629e" href={`/writing/${item.slug}`} aria-label={`Read ${item.title}`}>Read note ↗</a></article>)}</div></div>
 }
 
