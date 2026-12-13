@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/writing",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/writing/:note",
+      "destination": "/index.html"
+    }
+  ]
+}
