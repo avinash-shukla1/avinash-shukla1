@@ -11,6 +11,7 @@ const pages: Record<string, Metadata> = {
   '/projects/bookstore-app': { title: 'Bookstore App — case study', description: 'Explore Avinash Shukla’s MERN-stack Bookstore App project.' },
   '/projects/ecommerce-cart': { title: 'E-commerce Cart — case study', description: 'Explore Avinash Shukla’s React-based shopping cart project.' },
   '/writing/building-with-both-sides-in-mind': { title: 'Building with both sides in mind', description: 'A field note by Avinash Shukla on the connection between useful interfaces and reliable backend systems.' },
+  '/writing/react-cart-after-refresh': { title: 'How I Made a React Shopping Cart Survive a Page Refresh', description: 'How Avinash Shukla preserves a React and Redux Toolkit cart across refreshes by storing product IDs and quantities and validating restored data.' },
   '/writing/motion-with-a-purpose': { title: 'Motion with a purpose', description: 'A field note by Avinash Shukla about visual pacing and clarity in web animation.' },
 }
 
