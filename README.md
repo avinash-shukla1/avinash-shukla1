@@ -1,7 +1,7 @@
 <h1 align="center">Avinash Shukla</h1>
 <p align="center"><strong>Full-stack developer · MERN</strong></p>
 <p align="center">
-  <a href="https://frontend-azure-xi-9fum8hsp7s.vercel.app/"><strong>Portfolio</strong></a> ·
+  <a href="https://avinash-shukla1.github.io/Avinash-portfolio/"><strong>Portfolio</strong></a> ·
   <a href="https://www.linkedin.com/in/avinash-shukla-66b11823a/">LinkedIn</a> ·
   <a href="mailto:avinashshukla8498@gmail.com">Email</a> ·
   <a href="https://www.instagram.com/shadow_code_x/">Instagram</a>
