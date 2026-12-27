@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://frontend-azure-xi-9fum8hsp7s.vercel.app/sitemap.xml
