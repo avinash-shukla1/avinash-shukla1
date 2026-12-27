@@ -1,0 +1,31 @@
+name: Refresh public GitHub contribution totals
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-contribution-sync
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Test parser and updater
+        run: python3 -m unittest discover -s scripts -p 'test_update_contributions.py'
+      - name: Fetch public calendar totals
+        run: python3 scripts/update_contributions.py
+      - name: Commit only if counts changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Contribution totals unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: refresh public contribution totals"
+          git push origin HEAD:main
